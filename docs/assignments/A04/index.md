@@ -78,6 +78,8 @@ There is a bit more to the code that AI added. For one, I had AI add a debug mod
 
 ## Circuit Diagram and Design
 
+
+
 ## Code
 ### Original Final Code I Created
 
@@ -91,21 +93,36 @@ At least a few sentences on: what went well, what you learned, what was difficul
 
 A short paragraph on: What could be improved and/or expanded on? How could you actually turn your project into a usable product and/or how does it relate to products that are available for purchase? What changes would you make to the sensor(s) and/or actuator(s) if you had a budget and/or more time? Are there other options could work?
 ### What Went Well?
-For the most important distances, the product works somewhat correctly. 
+For the most important distances, the product works mostly correctly. 
 
 ### What I Learned?
-First time I ended up using AI to revamp my code. A decade or more ago I used ultrasonic sensor for 1 day and I was given the code. Implemented everything I learn
+Throughout the semester I learned to use a servo and LED, but I had never used 
 
 
 ### What Was Difficult
-CAD models
-Video editing
-Coding by far the hardest
+Creating the CAD files was rather rough because of the time commitment it took to create. The servo mount was a bit tough at times, but I am decently experienced with CAD so it was mostly just the time commientment it took to create everything. Video editing was a bit difficult for me as well since I have never edited videos before in my life before this semester. Thankfully DaVinci Resolve was easy to use and AI helped me figure out some things I just had no idea what to do. Coding was by far the hardest. Coding took a very long time because I never coded something this advanced before. Luckily I found the example code from IDE and online along with the professors code, so it became more manageable. Also grateful I took a coding class over summer break to prime me a little bit. 
 
 ### What Could Be Improved?
-arduino overkill and better to make a decidated microcontroller
+There were three major issues with my product
+#### Issue 1
+Prior to the revamped code, the sensor briefly detects the car at 8–10 ft but only consistently detects it at 6.5–6.8 ft, despite having a rated range of 13 ft. The revamped code was able to bring the consistent range to 8.5ft, but not further. This is where the cracks start to show for the ultrasonic sensor. So what is wrong with the ultrasonic sensor? It is really easy for the environment to reduce its effective range, such as simple factors like humidity and temperature. Additionally, the spec sheet recommends measuring objects with at least 5.38 sq ft of smooth surface, which most cars lack. While code can partially mitigate these issues, it cannot completely compensate for a cheap, low-quality sensor.
+#### Issue 2
+While parked within the range where the light should remain on, it began flickering randomly. Using the serial monitor, I found that measurements fluctuated by about 3.5 inches, significantly higher than the expected 3 mm the spec sheet states. I am almost certain this is my lack of knowledge at fault and not the sensor. My understanding of circuits is still very limited. I suspect some form of interference is causing these fluctuations, but I lack the knowledge and remaining time to properly diagnose the issue. At this point, I am just glad it partially works.
+#### Issue 3
+Even within the sensor's consistent range, the flag experiences noticeable jittering. While the sensor may explain some of this with the fluctuation issue, the SG90 servo may also be responsible. What is wrong with the servo? I noticed significantly less jitter when raising the flag than when lowering it. Through testing and extensive assistance from ChatGPT, I identified two possible hardware issues:
+
+- Gear backlash: Small gaps between the internal gears allow unwanted movement during minor adjustments.
+- Internal controller: The cheap SG90 may struggle with smooth, slow rotations despite handling larger, faster movements well.
+  
+
+
 ### What Components Can Be Replaced to Improve It?
-The sensor replaced with LIDar
+#### Sensor
+The sensor should absolutely be replaced with a more advanced component that does the same thing, like LiDAR. LiDAR operates similarly to an ultrasonic sensor but uses light instead of sound. Its faster signal propagation and more focused beam can reduce latency and some detection issues. Unlike sound waves, which spread out significantly over distance, light will just stay in a straight line (although it may deflect into a different direction).
+#### Servo
+A servo is still great for this. The problem is that the one that comes with the Arduino is very cheaply made. A higher-quality servo would likely provide smoother movement and possibly reduce latency a bit.
+#### Micro Controller
+The Arduino is simply overkill for this use case. A significant amount of it is useless for my product, it takes too much space, and alternatives can be made cheaper. Alternatives as in a micro controller specifically made for this product that is incredibly stripped down.
 ### What Adjustments to Make It a Real Product?
 
 
