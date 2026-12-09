@@ -12,7 +12,7 @@ theme:
 nav:
   - Home: index.md
   - Project:
-      - For Later: assignments/A01/index.md
+      - Project Proposal: assignments/A01/index.md
       - Project Check In Part 1: assignments/A02/index.md
       - Project Check In Part 2: assignments/A03/index.md
       - Final Project: assignments/A04/index.md
