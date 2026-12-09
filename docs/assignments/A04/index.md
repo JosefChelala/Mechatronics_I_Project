@@ -75,6 +75,9 @@ Leaving is the exact same, except now in reverse.
 There is a bit more to the code that AI added. For one, I had AI add a debug mode to shoot out the sensor readings and sometimes what the angle was for the servo. There was some nice improvements when I made ChatGPT completely revamp my code. I had it smooth out the clock wise rotation as much as it could, but gravity made smoothing out counter-clock wise rotation without making drastic changes. The revamp also improved the range that the ultrasonic sensor could take readings from, bumping it from around 6.5ft to 8.5ft. Lastly, it used more efficient coding techniques to try to bring the overall delay down as much as it could.
 
 ## System Diagram
+<img width="1295" height="1301" alt="Parking_Indicator_System_Diagram" src="https://github.com/user-attachments/assets/10a0ee34-1c08-4a6c-8198-73d1e11bba6c" />
+
+
 
 ## Circuit Diagram and Design
 <img width="1843" height="1333" alt="image" src="https://github.com/user-attachments/assets/f46a688d-44d7-43d0-bc15-5b4baf483aba" />
@@ -380,21 +383,17 @@ void loop() {
 
 
 ## Reflection and Discussion
-At least a few sentences on: what went well, what you learned, what was difficult.
-
-A short paragraph on: What could be improved and/or expanded on? How could you actually turn your project into a usable product and/or how does it relate to products that are available for purchase? What changes would you make to the sensor(s) and/or actuator(s) if you had a budget and/or more time? Are there other options could work?
 ### What Went Well?
-For the most important distances, the product works mostly correctly. 
-
+Focusing on the the most important distances (the last 6 feet), the product works mostly correct. The servo senses the right distances. The flag follows the car moving back and fourth at the right distances and it doesn't feel like there is a massive delay. Lastly, the LED also follows the right distances as well. So really, I succeeded in the final goal for my project and parking is now a lot easier.
 ### What I Learned?
-Throughout the semester I learned to use a servo and LED, but I had never used 
+Throughout the semester I learned to use a servo and LED, but I only ever used an ultrasonic sensor once in my life and the code was given to me. So for the first time, I was able to learn how the sensor works and apply it myself. Furthermore, this is the first time in my life that I have successfully combined some of my manufacturing skills with circuitry because I would always mess up something with the circuit. This leads me to the last major thing I learned. AI is way better at writing code then me, but can still help me to learn. I still have my serious personal issues with AI, but this project really showed me that I have to learned to use it better or else I will be left behind.
 
 
 ### What Was Difficult
-Creating the CAD files was rather rough because of the time commitment it took to create. The servo mount was a bit tough at times, but I am decently experienced with CAD so it was mostly just the time commientment it took to create everything. Video editing was a bit difficult for me as well since I have never edited videos before in my life before this semester. Thankfully DaVinci Resolve was easy to use and AI helped me figure out some things I just had no idea what to do. Coding was by far the hardest. Coding took a very long time because I never coded something this advanced before. Luckily I found the example code from IDE and online along with the professors code, so it became more manageable. Also grateful I took a coding class over summer break to prime me a little bit. 
+Creating the CAD files was rather rough because of the time commitment it took to create. The servo mount was a bit tough at times, but I am decently experienced with CAD so it was mostly just the time commitment it took to create everything. Video editing was a bit difficult for me as well since I have never edited videos before in my life before this semester. Thankfully DaVinci Resolve was easy to use and AI helped me figure out some things I just had no idea what to do. Coding was by far the hardest. Coding took a very long time because I never coded something this advanced before. Luckily I found the example code from IDE and online along with the professors code, so it became more manageable. Also grateful I took a coding class over summer break to prime me a little bit. 
 
 ### What Could Be Improved?
-There were three major issues with my product
+There were three major issues with my product.
 #### Issue 1
 Prior to the revamped code, the sensor briefly detects the car at 8–10 ft but only consistently detects it at 6.5–6.8 ft, despite having a rated range of 13 ft. The revamped code was able to bring the consistent range to 8.5ft, but not further. This is where the cracks start to show for the ultrasonic sensor. So what is wrong with the ultrasonic sensor? It is really easy for the environment to reduce its effective range, such as simple factors like humidity and temperature. Additionally, the spec sheet recommends measuring objects with at least 5.38 sq ft of smooth surface, which most cars lack. While code can partially mitigate these issues, it cannot completely compensate for a cheap, low-quality sensor.
 #### Issue 2
@@ -415,5 +414,5 @@ A servo is still great for this. The problem is that the one that comes with the
 #### Micro Controller
 The Arduino is simply overkill for this use case. A significant amount of it is useless for my product, it takes too much space, and alternatives can be made cheaper. Alternatives as in a micro controller specifically made for this product that is incredibly stripped down.
 ### What Adjustments to Make It a Real Product?
-
+Besides improving the components and ironing out the issues. One big way to make it a real product is to condense the servo and micro controller into a small compartment with all the wiring contained inside. Having all my wires out is obviously very unprofessional and possibly dangerous. I would still keep the sensor separate from the other, though still connected, two to allow different options on how to place everything considering everyone will have different garage setups and even just plain personal preferences. Additionally, I would only have one power source. I only did it because I did not how to do it effectively and did not want to spend the extra time trying to figure out how.
 
