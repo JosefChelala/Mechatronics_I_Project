@@ -1,6 +1,8 @@
 # Final Project
 
 ## Video Demo
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wDkMoqs4YlQ?si=tMYTmsV3_IGPaCbJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 
 ## Description and Project Documentation
 ### Original Project Goals
@@ -11,37 +13,39 @@ In the end, I took things a step further. On top of my original idea, I also add
 #### Servo Mount 
 ##### Printing 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/TMJBUQY2_SM?si=oanCuZcyToE_uQb3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-##### Final 
-
-
-##### How does it attach?
-
-
+##### Final and Assembly
+<iframe width="560" height="315" src="https://www.youtube.com/embed/1Aa29qC1rjo?si=NovoboK2dIDlKDbE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### LED Mount
 ##### Printing 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/gs2-YzPL0cA?si=hP_y1yNxxG_wcIA3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-##### Final 
-
-##### How does it attach?
-
+##### Final and Assembly
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qbVbfUp1bfA?si=B0cPUvzwTEMh0Mvl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Ultrasonic Sensor Stand
 ##### Printing 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Pb6H3uUvtTI?si=X7dBIGWdPwAcSQuk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-##### Final 
-
-##### How does it attach?
+##### Final and Assembly
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VBQueB4dQzw?si=bWlJjOV-17vU9o4l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Flag Attachment
 ##### Cutting
 <iframe width="560" height="315" src="https://www.youtube.com/embed/zYV0X4wtl3Q?si=6ZOz8H5S62Gu0x3o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-##### Final
+##### Final and Assembly
+A four cross armed servo arm that comes with the kit is screwed into the holes of the stick at the kite. Then, you use a longer screw to screw the flag into the servo motors shaft. 
+
+
+<img width="3000" height="4000" alt="20261123_223044" src="https://github.com/user-attachments/assets/0b14729f-eded-4320-89e5-f6b2bc9a457b" />
+
+
+<img width="586" height="776" alt="image" src="https://github.com/user-attachments/assets/79ca37b2-44f6-4de5-9bab-f335e7c587a2" />
 
 #### Power Supply 
-Since the original power supply did not work, I had to find a new one. 
+Since the original power supply did not work, I had to find a new one. In the end, [I found this 1.3A variable power supply from Micro Center](https://www.microcenter.com/product/710639/CPUAC1U1300_Universal_Power_Adapter?iitt=Rf8_RMhWhyULaeighM_-xFYDOFxlOF_7&MccGuid=4DB231AC-D731-446A-8E25-7CC67683918C). There are couple great reasons why I chose it, but two main ones. For one, it allowed me to switch between 5V and 6V. I wanted to increase the voltage to 6V for the servo try to increase the overall speed that would help reduce latency. If it turns out the 6V kills the servo, I have a plan to fall back on with my spare servo motor. Second, it has overload protection so in case I somehow greatly mess this up it reduces the risk of fire and components breaking. Especially great if I accidentally short circuit its wires on accident. 
 
 
+
+<img width="4000" height="3000" alt="20261124_013351" src="https://github.com/user-attachments/assets/c34f822f-e631-414e-8a7e-413b6a225dca" />
 
 ### How It Works
 After all the components are connected to their add-ons and the circuit is put together, the final version overall works nearly the same as I originally intended. 
@@ -99,9 +103,9 @@ Video editing
 Coding by far the hardest
 
 ### What Could Be Improved?
-
+arduino overkill and better to make a decidated microcontroller
 ### What Components Can Be Replaced to Improve It?
-
+The sensor replaced with LIDar
 ### What Adjustments to Make It a Real Product?
 
 
