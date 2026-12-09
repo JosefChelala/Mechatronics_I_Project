@@ -77,12 +77,16 @@ There is a bit more to the code that AI added. For one, I had AI add a debug mod
 ## System Diagram
 
 ## Circuit Diagram and Design
+<img width="1843" height="1333" alt="image" src="https://github.com/user-attachments/assets/f46a688d-44d7-43d0-bc15-5b4baf483aba" />
 
+
+
+<img width="2687" height="1613" alt="CIRCUIT" src="https://github.com/user-attachments/assets/e9822229-46ac-44f8-9582-149192c838f3" />
 
 
 ## Code
 ### Original Final Code I Created
-```cpp
+```arduino
 /*
 Arduino parking indicator
 
